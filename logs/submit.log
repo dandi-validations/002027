@@ -1,0 +1,236 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-25T14:09:52+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-25T14:09:52+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 002027 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002027 --output ./derivatives bash './code/run.sh' '.' '002027' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002027/draft/dandiset.yaml?versionId=C7BvIh_q8v7oqDpW8FEc4YuD3HyY7qHB'"...
+2026-12-25T14:09:52+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002027 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PBS-dmso-16-realll-nac-pbs-dmso-#2026-10-2/sub-Gradient-20-30-PBS-dmso-16-realll-nac-pbs-dmso-#2026-10-2_ses-20261002T142500_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PBS-dmso-10-REAL-nac-pbs-dmso-#2026-9-18/sub-Gradient-20-30-PBS-dmso-10-REAL-nac-pbs-dmso-#2026-9-18_ses-20260918T180500_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PBS-DMSO-08-reallllllll-nac-pbs-dmso-#2026-9-15/sub-Gradient-20-30-PBS-DMSO-08-reallllllll-nac-pbs-dmso-#2026-9-15_ses-20260915T150300_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PBS-DMSO-07-nac-pbs-dmso-#2026-9-11/sub-Gradient-20-30-PBS-DMSO-07-nac-pbs-dmso-#2026-9-11_ses-20260911T151600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PBS-DMSO-14-real-nac-pbs-dmso-#2026-9-25/sub-Gradient-20-30-PBS-DMSO-14-real-nac-pbs-dmso-#2026-9-25_ses-20260925T153300_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PBS-mptges1i-07-real-nac-pbs-mptges1i-#2026-9-11/sub-Gradient-20-30-PBS-mptges1i-07-real-nac-pbs-mptges1i-#2026-9-11_ses-20260911T160600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PBS-mptges1i-08-reallllllll-nac-pbs-mptges1i-#2026-9-15/sub-Gradient-20-30-PBS-mptges1i-08-reallllllll-nac-pbs-mptges1i-#2026-9-15_ses-20260915T165600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PBS-mptges1i-14-nac-pbs-mptges1i-#2026-9-25/sub-Gradient-20-30-PBS-mptges1i-14-nac-pbs-mptges1i-#2026-9-25_ses-20260925T162500_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PBS-mptges1i-10-nac-pbs-mptges1i-#2026-9-18/sub-Gradient-20-30-PBS-mptges1i-10-nac-pbs-mptges1i-#2026-9-18_ses-20260918T172100_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PBS-mptges1i-16-nac-pbs-mptges1i-#2026-10-2/sub-Gradient-20-30-PBS-mptges1i-16-nac-pbs-mptges1i-#2026-10-2_ses-20261002T133200_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-dmso-01-nac-pbs-dmso-#2026-9-3/sub-Gradient-20-30-Pbs-dmso-01-nac-pbs-dmso-#2026-9-3_ses-20260903T164300_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-dmso-02-nac-polyic-dmso-#2026-9-3/sub-Gradient-20-30-Pbs-dmso-02-nac-polyic-dmso-#2026-9-3_ses-20260903T180400_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-dmso-05-nac-pbs-dmso-#2026-9-10/sub-Gradient-20-30-Pbs-dmso-05-nac-pbs-dmso-#2026-9-10_ses-20260910T161700_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-dmso-06-nac-pbs-dmso--#2026-9-10/sub-Gradient-20-30-Pbs-dmso-06-nac-pbs-dmso--#2026-9-10_ses-20260910T194500_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-dmso-11-nac-pbs-dmso--#2026-9-18/sub-Gradient-20-30-Pbs-dmso-11-nac-pbs-dmso--#2026-9-18_ses-20260918T211600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-mptges1i-05-nac-pbs-mptges1i-#2026-9-10/sub-Gradient-20-30-Pbs-mptges1i-05-nac-pbs-mptges1i-#2026-9-10_ses-20260910T153700_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-mptges1i-06-nac-pbs-mptges1i--#2026-9-10/sub-Gradient-20-30-Pbs-mptges1i-06-nac-pbs-mptges1i--#2026-9-10_ses-20260910T190500_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-mptges1i-11-nac-pbs-mptges1i--#2026-9-18/sub-Gradient-20-30-Pbs-mptges1i-11-nac-pbs-mptges1i--#2026-9-18_ses-20260918T203800_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-mptges1i-13-nac-pbs-mptges1i-#2026-9-24/sub-Gradient-20-30-Pbs-mptges1i-13-nac-pbs-mptges1i-#2026-9-24_ses-20260924T192900_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-mptgesi-01-nac-pbs-mptgesi-#2026-9-3/sub-Gradient-20-30-Pbs-mptgesi-01-nac-pbs-mptgesi-#2026-9-3_ses-20260903T160200_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Pbs-mptgesi-02-real-nac-pbs-mptgei-#2026-9-3/sub-Gradient-20-30-Pbs-mptgesi-02-real-nac-pbs-mptgei-#2026-9-3_ses-20260903T192600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PolyIC-dmso-01-real-nac-polyic-dmso-#2026-9-3/sub-Gradient-20-30-PolyIC-dmso-01-real-nac-polyic-dmso-#2026-9-3_ses-20260903T152200_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PolyIC-dmso-10-nac-polyic-dmso-#2026-9-18/sub-Gradient-20-30-PolyIC-dmso-10-nac-polyic-dmso-#2026-9-18_ses-20260918T164200_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PolyIC-mptges1i-10-nac-polyic-mtpges1i-#2026-9-18/sub-Gradient-20-30-PolyIC-mptges1i-10-nac-polyic-mtpges1i-#2026-9-18_ses-20260918T154500_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-PolyIC-mptgesi-01-real-nac-polyic-mptgesi-#2026-9-3/sub-Gradient-20-30-PolyIC-mptgesi-01-real-nac-polyic-mptgesi-#2026-9-3_ses-20260903T141000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-dmao-05-nac-polyic-dmso-#2026-9-10/sub-Gradient-20-30-Polyic-dmao-05-nac-polyic-dmso-#2026-9-10_ses-20260910T145000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-dmso-02-real-nac-polyic-dmso-#2026-9-3/sub-Gradient-20-30-Polyic-dmso-02-real-nac-polyic-dmso-#2026-9-3_ses-20260903T181200_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-dmso-06-nac-polyic-dmso-#2026-9-10/sub-Gradient-20-30-Polyic-dmso-06-nac-polyic-dmso-#2026-9-10_ses-20260910T180600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-dmso-07-nac-polyic-dmso-#2026-9-11/sub-Gradient-20-30-Polyic-dmso-07-nac-polyic-dmso-#2026-9-11_ses-20260911T164100_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-dmso-08-nac-polyic-dmso-#2026-9-15/sub-Gradient-20-30-Polyic-dmso-08-nac-polyic-dmso-#2026-9-15_ses-20260915T173100_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-dmso-11-nac-polyic-dmso--#2026-9-18/sub-Gradient-20-30-Polyic-dmso-11-nac-polyic-dmso--#2026-9-18_ses-20260918T194800_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-dmso-13-reallll-nac-polyic-dmso-#2026-9-24/sub-Gradient-20-30-Polyic-dmso-13-reallll-nac-polyic-dmso-#2026-9-24_ses-20260924T183200_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-mptges1i-05-nac-polyic-mptges1i-#2026-9-10/sub-Gradient-20-30-Polyic-mptges1i-05-nac-polyic-mptges1i-#2026-9-10_ses-20260910T141300_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-mptges1i-06-nac-polyic-mptges1i-#2026-9-10/sub-Gradient-20-30-Polyic-mptges1i-06-nac-polyic-mptges1i-#2026-9-10_ses-20260910T171100_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-mptges1i-07-reall-nac-polyic-mptges1i-#2026-9-11/sub-Gradient-20-30-Polyic-mptges1i-07-reall-nac-polyic-mptges1i-#2026-9-11_ses-20260911T174200_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-mptges1i-08-real-nac-polyic-mptges1i-#2026-9-15/sub-Gradient-20-30-Polyic-mptges1i-08-real-nac-polyic-mptges1i-#2026-9-15_ses-20260915T182000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-mptges1i-11-nac-polyic-mptges1i-#2026-9-18/sub-Gradient-20-30-Polyic-mptges1i-11-nac-polyic-mptges1i-#2026-9-18_ses-20260918T190900_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-mptges1i-13-realllllllll-nac-polyic-mptges1i-#2026-9-24/sub-Gradient-20-30-Polyic-mptges1i-13-realllllllll-nac-polyic-mptges1i-#2026-9-24_ses-20260924T160600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-dmso-03-nac-pbs-dmso-#2026-9-8/sub-Gradient-20-30-pbs-dmso-03-nac-pbs-dmso-#2026-9-8_ses-20260908T171800_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-Polyic-mptgesi-02-nac-polyic-mptgesi-#2026-9-3/sub-Gradient-20-30-Polyic-mptgesi-02-nac-polyic-mptgesi-#2026-9-3_ses-20260903T172600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-dmso-04-nac-pbs-dmso-#2026-9-8/sub-Gradient-20-30-pbs-dmso-04-nac-pbs-dmso-#2026-9-8_ses-20260908T195600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-dmso-09-real-nac-pbs-dmso-#2026-9-17/sub-Gradient-20-30-pbs-dmso-09-real-nac-pbs-dmso-#2026-9-17_ses-20260917T192700_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-dmso-12-nac-pbs-dmso-#2026-9-17/sub-Gradient-20-30-pbs-dmso-12-nac-pbs-dmso-#2026-9-17_ses-20260917T134000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-dmso-13-real-nac-pbs-dmso-#2026-9-25/sub-Gradient-20-30-pbs-dmso-13-real-nac-pbs-dmso-#2026-9-25_ses-20260925T201200_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-dmso-17-nac-pbs-dmso-#2026-10-2/sub-Gradient-20-30-pbs-dmso-17-nac-pbs-dmso-#2026-10-2_ses-20261002T180400_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-mptges1i-03-nac-pbs-mptges1i-#2026-9-8/sub-Gradient-20-30-pbs-mptges1i-03-nac-pbs-mptges1i-#2026-9-8_ses-20260908T162800_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-mptges1i-04-nac-pbs-mptges1i-#2026-9-8/sub-Gradient-20-30-pbs-mptges1i-04-nac-pbs-mptges1i-#2026-9-8_ses-20260908T191900_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-mptges1i-09-nac-pbs-mptges1i-#2026-9-17/sub-Gradient-20-30-pbs-mptges1i-09-nac-pbs-mptges1i-#2026-9-17_ses-20260917T203000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-mptges1i-12-real-nac-pbs-mptges1i-#2026-9-17/sub-Gradient-20-30-pbs-mptges1i-12-real-nac-pbs-mptges1i-#2026-9-17_ses-20260917T143800_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-dmso-04-nac-polyic-dmso-#2026-9-8/sub-Gradient-20-30-polyic-dmso-04-nac-polyic-dmso-#2026-9-8_ses-20260908T184000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-dmso-09-real-nac-polyic-dmso-#2026-9-17/sub-Gradient-20-30-polyic-dmso-09-real-nac-polyic-dmso-#2026-9-17_ses-20260917T214500_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-pbs-mptges1i-17-nac-pbs-mptges1i-#2026-10-2/sub-Gradient-20-30-pbs-mptges1i-17-nac-pbs-mptges1i-#2026-10-2_ses-20261002T172700_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-dmso-03-nac-polyic-dmso-#2026-9-8/sub-Gradient-20-30-polyic-dmso-03-nac-polyic-dmso-#2026-9-8_ses-20260908T154700_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-dmso-12-nac-polyic-dmso-#2026-9-17/sub-Gradient-20-30-polyic-dmso-12-nac-polyic-dmso-#2026-9-17_ses-20260917T163900_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-dmso-14-nac-polyic-dmso-#2026-9-25/sub-Gradient-20-30-polyic-dmso-14-nac-polyic-dmso-#2026-9-25_ses-20260925T180300_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-dmso-16-nac-polyic-dmso-#2026-10-2/sub-Gradient-20-30-polyic-dmso-16-nac-polyic-dmso-#2026-10-2_ses-20261002T161600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-mptges1-12-reall-nac-polyic-mptges1-#2026-9-17/sub-Gradient-20-30-polyic-mptges1-12-reall-nac-polyic-mptges1-#2026-9-17_ses-20260917T175900_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-dmso-17-nac-polyic-dmso-#2026-10-2/sub-Gradient-20-30-polyic-dmso-17-nac-polyic-dmso-#2026-10-2_ses-20261002T191800_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-mptges1i-04-nac-polyic-mptges1i-#2026-9-8/sub-Gradient-20-30-polyic-mptges1i-04-nac-polyic-mptges1i-#2026-9-8_ses-20260908T175300_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-mptges1i-14-real-nac-polyic-mptges1i-#2026-9-25/sub-Gradient-20-30-polyic-mptges1i-14-real-nac-polyic-mptges1i-#2026-9-25_ses-20260925T190700_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-mptges1i-16-reallll-nac-polyic-mptges1i-#2026-10-2/sub-Gradient-20-30-polyic-mptges1i-16-reallll-nac-polyic-mptges1i-#2026-10-2_ses-20261002T153300_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-mptges1i-17-nac-polyic-mptges1i-#2026-10-2/sub-Gradient-20-30-polyic-mptges1i-17-nac-polyic-mptges1i-#2026-10-2_ses-20261002T184600_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002027/sub-Gradient-20-30-polyic-mptges1i-nac-polyic-mptges1i-#2026-9-8/sub-Gradient-20-30-polyic-mptges1i-nac-polyic-mptges1i-#2026-9-8_ses-20260908T145200_behavior.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 63)
+Registered 63 of 63 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002027 (--missing-file-content=stream, -J 8) ===
+2026-12-25 14:09:59,580 [    INFO] Validating 63 files
+2026-12-25 14:10:09,081 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:09,427 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:09,597 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:10,057 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:10,295 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:10,419 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:10,520 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:10,804 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:11,246 [    INFO] [1/63] sub-Gradient-20-30-polyic-mptges1-12-reall-nac-polyic-mptges1-#2026-9-17/sub-Gradient-20-30-polyic-mptges1-12-reall-nac-polyic-mptges1-#2026-9-17_ses-20260917T175900_behavior.nwb: 2 issues
+2026-12-25 14:10:11,340 [    INFO] [2/63] sub-Gradient-20-30-PBS-mptges1i-07-real-nac-pbs-mptges1i-#2026-9-11/sub-Gradient-20-30-PBS-mptges1i-07-real-nac-pbs-mptges1i-#2026-9-11_ses-20260911T160600_behavior.nwb: 2 issues
+2026-12-25 14:10:11,740 [    INFO] [3/63] sub-Gradient-20-30-PolyIC-mptges1i-10-nac-polyic-mtpges1i-#2026-9-18/sub-Gradient-20-30-PolyIC-mptges1i-10-nac-polyic-mtpges1i-#2026-9-18_ses-20260918T154500_behavior.nwb: 2 issues
+2026-12-25 14:10:12,177 [    INFO] [4/63] sub-Gradient-20-30-polyic-mptges1i-nac-polyic-mptges1i-#2026-9-8/sub-Gradient-20-30-polyic-mptges1i-nac-polyic-mptges1i-#2026-9-8_ses-20260908T145200_behavior.nwb: 2 issues
+2026-12-25 14:10:12,177 [    INFO] [5/63] sub-Gradient-20-30-PBS-mptges1i-10-nac-pbs-mptges1i-#2026-9-18/sub-Gradient-20-30-PBS-mptges1i-10-nac-pbs-mptges1i-#2026-9-18_ses-20260918T172100_behavior.nwb: 2 issues
+2026-12-25 14:10:12,389 [    INFO] [6/63] sub-Gradient-20-30-polyic-mptges1i-17-nac-polyic-mptges1i-#2026-10-2/sub-Gradient-20-30-polyic-mptges1i-17-nac-polyic-mptges1i-#2026-10-2_ses-20261002T184600_behavior.nwb: 2 issues
+2026-12-25 14:10:12,432 [    INFO] [7/63] sub-Gradient-20-30-polyic-dmso-17-nac-polyic-dmso-#2026-10-2/sub-Gradient-20-30-polyic-dmso-17-nac-polyic-dmso-#2026-10-2_ses-20261002T191800_behavior.nwb: 2 issues
+2026-12-25 14:10:12,826 [    INFO] [8/63] sub-Gradient-20-30-PolyIC-dmso-01-real-nac-polyic-dmso-#2026-9-3/sub-Gradient-20-30-PolyIC-dmso-01-real-nac-polyic-dmso-#2026-9-3_ses-20260903T152200_behavior.nwb: 2 issues
+2026-12-25 14:10:15,234 [    INFO] [9/63] sub-Gradient-20-30-PBS-dmso-16-realll-nac-pbs-dmso-#2026-10-2/sub-Gradient-20-30-PBS-dmso-16-realll-nac-pbs-dmso-#2026-10-2_ses-20261002T142500_behavior.nwb: 2 issues
+2026-12-25 14:10:15,341 [    INFO] [10/63] sub-Gradient-20-30-PBS-mptges1i-08-reallllllll-nac-pbs-mptges1i-#2026-9-15/sub-Gradient-20-30-PBS-mptges1i-08-reallllllll-nac-pbs-mptges1i-#2026-9-15_ses-20260915T165600_behavior.nwb: 2 issues
+2026-12-25 14:10:15,708 [    INFO] [11/63] sub-Gradient-20-30-polyic-mptges1i-16-reallll-nac-polyic-mptges1i-#2026-10-2/sub-Gradient-20-30-polyic-mptges1i-16-reallll-nac-polyic-mptges1i-#2026-10-2_ses-20261002T153300_behavior.nwb: 2 issues
+2026-12-25 14:10:15,862 [    INFO] [12/63] sub-Gradient-20-30-Pbs-mptges1i-06-nac-pbs-mptges1i--#2026-9-10/sub-Gradient-20-30-Pbs-mptges1i-06-nac-pbs-mptges1i--#2026-9-10_ses-20260910T190500_behavior.nwb: 2 issues
+2026-12-25 14:10:16,003 [    INFO] [13/63] sub-Gradient-20-30-polyic-mptges1i-04-nac-polyic-mptges1i-#2026-9-8/sub-Gradient-20-30-polyic-mptges1i-04-nac-polyic-mptges1i-#2026-9-8_ses-20260908T175300_behavior.nwb: 2 issues
+2026-12-25 14:10:16,115 [    INFO] [14/63] sub-Gradient-20-30-pbs-dmso-09-real-nac-pbs-dmso-#2026-9-17/sub-Gradient-20-30-pbs-dmso-09-real-nac-pbs-dmso-#2026-9-17_ses-20260917T192700_behavior.nwb: 2 issues
+2026-12-25 14:10:16,197 [    INFO] [15/63] sub-Gradient-20-30-PBS-DMSO-08-reallllllll-nac-pbs-dmso-#2026-9-15/sub-Gradient-20-30-PBS-DMSO-08-reallllllll-nac-pbs-dmso-#2026-9-15_ses-20260915T150300_behavior.nwb: 2 issues
+2026-12-25 14:10:16,859 [    INFO] [16/63] sub-Gradient-20-30-Pbs-dmso-06-nac-pbs-dmso--#2026-9-10/sub-Gradient-20-30-Pbs-dmso-06-nac-pbs-dmso--#2026-9-10_ses-20260910T194500_behavior.nwb: 2 issues
+2026-12-25 14:10:18,634 [    INFO] [17/63] sub-Gradient-20-30-PBS-mptges1i-14-nac-pbs-mptges1i-#2026-9-25/sub-Gradient-20-30-PBS-mptges1i-14-nac-pbs-mptges1i-#2026-9-25_ses-20260925T162500_behavior.nwb: 2 issues
+2026-12-25 14:10:18,751 [    INFO] [18/63] sub-Gradient-20-30-Polyic-dmso-07-nac-polyic-dmso-#2026-9-11/sub-Gradient-20-30-Polyic-dmso-07-nac-polyic-dmso-#2026-9-11_ses-20260911T164100_behavior.nwb: 2 issues
+2026-12-25 14:10:19,806 [    INFO] [19/63] sub-Gradient-20-30-pbs-dmso-12-nac-pbs-dmso-#2026-9-17/sub-Gradient-20-30-pbs-dmso-12-nac-pbs-dmso-#2026-9-17_ses-20260917T134000_behavior.nwb: 2 issues
+2026-12-25 14:10:19,920 [    INFO] [20/63] sub-Gradient-20-30-Pbs-dmso-11-nac-pbs-dmso--#2026-9-18/sub-Gradient-20-30-Pbs-dmso-11-nac-pbs-dmso--#2026-9-18_ses-20260918T211600_behavior.nwb: 2 issues
+2026-12-25 14:10:20,021 [    INFO] [21/63] sub-Gradient-20-30-Polyic-dmso-06-nac-polyic-dmso-#2026-9-10/sub-Gradient-20-30-Polyic-dmso-06-nac-polyic-dmso-#2026-9-10_ses-20260910T180600_behavior.nwb: 2 issues
+2026-12-25 14:10:20,265 [    INFO] [22/63] sub-Gradient-20-30-Polyic-mptges1i-06-nac-polyic-mptges1i-#2026-9-10/sub-Gradient-20-30-Polyic-mptges1i-06-nac-polyic-mptges1i-#2026-9-10_ses-20260910T171100_behavior.nwb: 2 issues
+2026-12-25 14:10:20,384 [    INFO] [23/63] sub-Gradient-20-30-pbs-mptges1i-09-nac-pbs-mptges1i-#2026-9-17/sub-Gradient-20-30-pbs-mptges1i-09-nac-pbs-mptges1i-#2026-9-17_ses-20260917T203000_behavior.nwb: 2 issues
+2026-12-25 14:10:20,888 [    INFO] [24/63] sub-Gradient-20-30-polyic-dmso-03-nac-polyic-dmso-#2026-9-8/sub-Gradient-20-30-polyic-dmso-03-nac-polyic-dmso-#2026-9-8_ses-20260908T154700_behavior.nwb: 2 issues
+2026-12-25 14:10:21,562 [    INFO] [25/63] sub-Gradient-20-30-Pbs-dmso-02-nac-polyic-dmso-#2026-9-3/sub-Gradient-20-30-Pbs-dmso-02-nac-polyic-dmso-#2026-9-3_ses-20260903T180400_behavior.nwb: 2 issues
+2026-12-25 14:10:22,192 [    INFO] [26/63] sub-Gradient-20-30-Polyic-mptges1i-07-reall-nac-polyic-mptges1i-#2026-9-11/sub-Gradient-20-30-Polyic-mptges1i-07-reall-nac-polyic-mptges1i-#2026-9-11_ses-20260911T174200_behavior.nwb: 2 issues
+2026-12-25 14:10:23,658 [    INFO] [27/63] sub-Gradient-20-30-Polyic-dmso-11-nac-polyic-dmso--#2026-9-18/sub-Gradient-20-30-Polyic-dmso-11-nac-polyic-dmso--#2026-9-18_ses-20260918T194800_behavior.nwb: 2 issues
+2026-12-25 14:10:23,739 [    INFO] [28/63] sub-Gradient-20-30-Pbs-mptges1i-11-nac-pbs-mptges1i--#2026-9-18/sub-Gradient-20-30-Pbs-mptges1i-11-nac-pbs-mptges1i--#2026-9-18_ses-20260918T203800_behavior.nwb: 2 issues
+2026-12-25 14:10:23,741 [    INFO] [29/63] sub-Gradient-20-30-PBS-mptges1i-16-nac-pbs-mptges1i-#2026-10-2/sub-Gradient-20-30-PBS-mptges1i-16-nac-pbs-mptges1i-#2026-10-2_ses-20261002T133200_behavior.nwb: 2 issues
+2026-12-25 14:10:23,883 [    INFO] [30/63] sub-Gradient-20-30-Polyic-dmso-08-nac-polyic-dmso-#2026-9-15/sub-Gradient-20-30-Polyic-dmso-08-nac-polyic-dmso-#2026-9-15_ses-20260915T173100_behavior.nwb: 2 issues
+2026-12-25 14:10:24,271 [    INFO] [31/63] sub-Gradient-20-30-pbs-mptges1i-12-real-nac-pbs-mptges1i-#2026-9-17/sub-Gradient-20-30-pbs-mptges1i-12-real-nac-pbs-mptges1i-#2026-9-17_ses-20260917T143800_behavior.nwb: 2 issues
+2026-12-25 14:10:24,653 [    INFO] [32/63] sub-Gradient-20-30-Pbs-mptges1i-13-nac-pbs-mptges1i-#2026-9-24/sub-Gradient-20-30-Pbs-mptges1i-13-nac-pbs-mptges1i-#2026-9-24_ses-20260924T192900_behavior.nwb: 2 issues
+2026-12-25 14:10:25,247 [    INFO] [33/63] sub-Gradient-20-30-PolyIC-dmso-10-nac-polyic-dmso-#2026-9-18/sub-Gradient-20-30-PolyIC-dmso-10-nac-polyic-dmso-#2026-9-18_ses-20260918T164200_behavior.nwb: 2 issues
+2026-12-25 14:10:26,152 [    INFO] [34/63] sub-Gradient-20-30-Pbs-mptgesi-02-real-nac-pbs-mptgei-#2026-9-3/sub-Gradient-20-30-Pbs-mptgesi-02-real-nac-pbs-mptgei-#2026-9-3_ses-20260903T192600_behavior.nwb: 2 issues
+2026-12-25 14:10:27,071 [    INFO] [35/63] sub-Gradient-20-30-PBS-DMSO-14-real-nac-pbs-dmso-#2026-9-25/sub-Gradient-20-30-PBS-DMSO-14-real-nac-pbs-dmso-#2026-9-25_ses-20260925T153300_behavior.nwb: 2 issues
+2026-12-25 14:10:27,415 [    INFO] [36/63] sub-Gradient-20-30-Pbs-mptges1i-05-nac-pbs-mptges1i-#2026-9-10/sub-Gradient-20-30-Pbs-mptges1i-05-nac-pbs-mptges1i-#2026-9-10_ses-20260910T153700_behavior.nwb: 2 issues
+2026-12-25 14:10:27,693 [    INFO] [37/63] sub-Gradient-20-30-PBS-dmso-10-REAL-nac-pbs-dmso-#2026-9-18/sub-Gradient-20-30-PBS-dmso-10-REAL-nac-pbs-dmso-#2026-9-18_ses-20260918T180500_behavior.nwb: 2 issues
+2026-12-25 14:10:28,205 [    INFO] [38/63] sub-Gradient-20-30-pbs-dmso-17-nac-pbs-dmso-#2026-10-2/sub-Gradient-20-30-pbs-dmso-17-nac-pbs-dmso-#2026-10-2_ses-20261002T180400_behavior.nwb: 2 issues
+2026-12-25 14:10:28,341 [    INFO] [39/63] sub-Gradient-20-30-PBS-DMSO-07-nac-pbs-dmso-#2026-9-11/sub-Gradient-20-30-PBS-DMSO-07-nac-pbs-dmso-#2026-9-11_ses-20260911T151600_behavior.nwb: 2 issues
+2026-12-25 14:10:28,712 [    INFO] [40/63] sub-Gradient-20-30-Polyic-mptges1i-05-nac-polyic-mptges1i-#2026-9-10/sub-Gradient-20-30-Polyic-mptges1i-05-nac-polyic-mptges1i-#2026-9-10_ses-20260910T141300_behavior.nwb: 2 issues
+2026-12-25 14:10:28,987 [    INFO] [41/63] sub-Gradient-20-30-polyic-dmso-14-nac-polyic-dmso-#2026-9-25/sub-Gradient-20-30-polyic-dmso-14-nac-polyic-dmso-#2026-9-25_ses-20260925T180300_behavior.nwb: 2 issues
+2026-12-25 14:10:29,878 [    INFO] [42/63] sub-Gradient-20-30-pbs-dmso-04-nac-pbs-dmso-#2026-9-8/sub-Gradient-20-30-pbs-dmso-04-nac-pbs-dmso-#2026-9-8_ses-20260908T195600_behavior.nwb: 2 issues
+2026-12-25 14:10:30,963 [    INFO] [43/63] sub-Gradient-20-30-Pbs-dmso-01-nac-pbs-dmso-#2026-9-3/sub-Gradient-20-30-Pbs-dmso-01-nac-pbs-dmso-#2026-9-3_ses-20260903T164300_behavior.nwb: 2 issues
+2026-12-25 14:10:31,308 [    INFO] [44/63] sub-Gradient-20-30-pbs-dmso-03-nac-pbs-dmso-#2026-9-8/sub-Gradient-20-30-pbs-dmso-03-nac-pbs-dmso-#2026-9-8_ses-20260908T171800_behavior.nwb: 2 issues
+2026-12-25 14:10:32,041 [    INFO] [45/63] sub-Gradient-20-30-Polyic-mptgesi-02-nac-polyic-mptgesi-#2026-9-3/sub-Gradient-20-30-Polyic-mptgesi-02-nac-polyic-mptgesi-#2026-9-3_ses-20260903T172600_behavior.nwb: 2 issues
+2026-12-25 14:10:32,187 [    INFO] [46/63] sub-Gradient-20-30-pbs-dmso-13-real-nac-pbs-dmso-#2026-9-25/sub-Gradient-20-30-pbs-dmso-13-real-nac-pbs-dmso-#2026-9-25_ses-20260925T201200_behavior.nwb: 2 issues
+2026-12-25 14:10:32,837 [    INFO] [47/63] sub-Gradient-20-30-polyic-dmso-09-real-nac-polyic-dmso-#2026-9-17/sub-Gradient-20-30-polyic-dmso-09-real-nac-polyic-dmso-#2026-9-17_ses-20260917T214500_behavior.nwb: 2 issues
+2026-12-25 14:10:32,916 [    INFO] [48/63] sub-Gradient-20-30-polyic-dmso-12-nac-polyic-dmso-#2026-9-17/sub-Gradient-20-30-polyic-dmso-12-nac-polyic-dmso-#2026-9-17_ses-20260917T163900_behavior.nwb: 2 issues
+2026-12-25 14:10:33,059 [    INFO] [49/63] sub-Gradient-20-30-Pbs-mptgesi-01-nac-pbs-mptgesi-#2026-9-3/sub-Gradient-20-30-Pbs-mptgesi-01-nac-pbs-mptgesi-#2026-9-3_ses-20260903T160200_behavior.nwb: 2 issues
+2026-12-25 14:10:33,993 [    INFO] [50/63] sub-Gradient-20-30-Pbs-dmso-05-nac-pbs-dmso-#2026-9-10/sub-Gradient-20-30-Pbs-dmso-05-nac-pbs-dmso-#2026-9-10_ses-20260910T161700_behavior.nwb: 2 issues
+2026-12-25 14:10:34,833 [    INFO] [51/63] sub-Gradient-20-30-polyic-mptges1i-14-real-nac-polyic-mptges1i-#2026-9-25/sub-Gradient-20-30-polyic-mptges1i-14-real-nac-polyic-mptges1i-#2026-9-25_ses-20260925T190700_behavior.nwb: 2 issues
+2026-12-25 14:10:34,956 [    INFO] [52/63] sub-Gradient-20-30-polyic-dmso-16-nac-polyic-dmso-#2026-10-2/sub-Gradient-20-30-polyic-dmso-16-nac-polyic-dmso-#2026-10-2_ses-20261002T161600_behavior.nwb: 2 issues
+2026-12-25 14:10:35,646 [    INFO] [53/63] sub-Gradient-20-30-Polyic-dmso-02-real-nac-polyic-dmso-#2026-9-3/sub-Gradient-20-30-Polyic-dmso-02-real-nac-polyic-dmso-#2026-9-3_ses-20260903T181200_behavior.nwb: 2 issues
+2026-12-25 14:10:35,868 [    INFO] [54/63] sub-Gradient-20-30-Polyic-dmao-05-nac-polyic-dmso-#2026-9-10/sub-Gradient-20-30-Polyic-dmao-05-nac-polyic-dmso-#2026-9-10_ses-20260910T145000_behavior.nwb: 2 issues
+2026-12-25 14:10:36,779 [    INFO] [55/63] sub-Gradient-20-30-Polyic-mptges1i-08-real-nac-polyic-mptges1i-#2026-9-15/sub-Gradient-20-30-Polyic-mptges1i-08-real-nac-polyic-mptges1i-#2026-9-15_ses-20260915T182000_behavior.nwb: 2 issues
+2026-12-25 14:10:36,824 [    INFO] [56/63] sub-Gradient-20-30-polyic-dmso-04-nac-polyic-dmso-#2026-9-8/sub-Gradient-20-30-polyic-dmso-04-nac-polyic-dmso-#2026-9-8_ses-20260908T184000_behavior.nwb: 2 issues
+2026-12-25 14:10:37,075 [    INFO] [57/63] sub-Gradient-20-30-Polyic-dmso-13-reallll-nac-polyic-dmso-#2026-9-24/sub-Gradient-20-30-Polyic-dmso-13-reallll-nac-polyic-dmso-#2026-9-24_ses-20260924T183200_behavior.nwb: 2 issues
+2026-12-25 14:10:37,124 [    INFO] [58/63] sub-Gradient-20-30-Polyic-mptges1i-13-realllllllll-nac-polyic-mptges1i-#2026-9-24/sub-Gradient-20-30-Polyic-mptges1i-13-realllllllll-nac-polyic-mptges1i-#2026-9-24_ses-20260924T160600_behavior.nwb: 2 issues
+2026-12-25 14:10:38,727 [    INFO] [59/63] sub-Gradient-20-30-pbs-mptges1i-17-nac-pbs-mptges1i-#2026-10-2/sub-Gradient-20-30-pbs-mptges1i-17-nac-pbs-mptges1i-#2026-10-2_ses-20261002T172700_behavior.nwb: 2 issues
+2026-12-25 14:10:38,800 [    INFO] [60/63] sub-Gradient-20-30-pbs-mptges1i-04-nac-pbs-mptges1i-#2026-9-8/sub-Gradient-20-30-pbs-mptges1i-04-nac-pbs-mptges1i-#2026-9-8_ses-20260908T191900_behavior.nwb: 2 issues
+2026-12-25 14:10:39,300 [    INFO] [61/63] sub-Gradient-20-30-Polyic-mptges1i-11-nac-polyic-mptges1i-#2026-9-18/sub-Gradient-20-30-Polyic-mptges1i-11-nac-polyic-mptges1i-#2026-9-18_ses-20260918T190900_behavior.nwb: 2 issues
+2026-12-25 14:10:39,348 [    INFO] [62/63] sub-Gradient-20-30-pbs-mptges1i-03-nac-pbs-mptges1i-#2026-9-8/sub-Gradient-20-30-pbs-mptges1i-03-nac-pbs-mptges1i-#2026-9-8_ses-20260908T162800_behavior.nwb: 2 issues
+2026-12-25 14:10:40,388 [    INFO] [63/63] sub-Gradient-20-30-PolyIC-mptgesi-01-real-nac-polyic-mptgesi-#2026-9-3/sub-Gradient-20-30-PolyIC-mptgesi-01-real-nac-polyic-mptgesi-#2026-9-3_ses-20260903T141000_behavior.nwb: 2 issues
+2026-12-25 14:10:41,985 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 189
+By severity:
+  WARNING: 126
+  INFO: 63
+By validator:
+  nwbinspector: 126
+  dandi: 63
+By standard:
+  N/A: 126
+  DANDI-LAYOUT: 63
+2026-12-25 14:10:41,986 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.09.57Z-3917.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-25 14:10:42,830 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.10.42Z-19233.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/002027/002027/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002027/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-25T14:10:47+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 002027 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002027 --output ./derivatives bash './code/run.sh' '.' '002027' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002027/draft/dandiset.yaml?versionId=C7BvIh_q8v7oqDpW8FEc4YuD3HyY7qHB'
+Log files location: ./logs/duct_
+Wall Clock Time: 54.633 sec
+Memory Peak Usage (RSS): 2.3 GB
+Memory Average Usage (RSS): 1.6 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 313.2 GB
+Memory Peak Percentage: 12.90%
+Memory Average Percentage: 8.90%
+CPU Peak Usage: 487.50%
+Average CPU Usage: 204.58%
+
